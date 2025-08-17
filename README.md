@@ -1,7 +1,7 @@
 
 # LeetCode Submissions
 
-![Easy](https://img.shields.io/badge/Easy-26-green)
+![Easy](https://img.shields.io/badge/Easy-27-green)
 ![Medium](https://img.shields.io/badge/Medium-3-orange)
 ![Hard](https://img.shields.io/badge/Hard-0-red)
 
@@ -36,3 +36,4 @@
 |  | [Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/undefined/) | Easy | Linked List, Math |
 |  | [Minimum Pair Removal to Sort Array I](https://leetcode.com/problems/undefined/) | Easy | Array, Doubly-Linked List, Hash Table, Heap (Priority Queue), Linked List, Ordered Set, Simulation |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array, Dynamic Programming |
