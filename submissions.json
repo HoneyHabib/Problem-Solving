@@ -1,305 +1,323 @@
-[
-  {
-    "id": 1,
-    "title": "Two Sum",
-    "title_slug": "two-sum",
-    "difficulty": "Easy",
-    "skills": [
-      "Array",
-      "Hash Table"
-    ]
-  },
-  {
-    "id": 2,
-    "title": "Add Two Numbers",
-    "title_slug": "add-two-numbers",
-    "difficulty": "Medium",
-    "skills": [
-      "Linked List",
-      "Math",
-      "Recursion"
-    ]
-  },
-  {
-    "id": 20,
-    "title": "Valid Parentheses",
-    "title_slug": "valid-parentheses",
-    "difficulty": "Easy",
-    "skills": [
-      "Stack",
-      "String"
-    ]
-  },
-  {
-    "id": 21,
-    "title": "Merge Two Sorted Lists",
-    "title_slug": "merge-two-sorted-lists",
-    "difficulty": "Easy",
-    "skills": [
-      "Linked List",
-      "Recursion"
-    ]
-  },
-  {
-    "id": 53,
-    "title": "Maximum Subarray",
-    "title_slug": "maximum-subarray",
-    "difficulty": "Medium",
-    "skills": [
-      "Array",
-      "Divide and Conquer",
-      "Dynamic Programming"
-    ]
-  },
-  {
-    "id": 83,
-    "title": "Remove Duplicates from Sorted List",
-    "title_slug": "remove-duplicates-from-sorted-list",
-    "difficulty": "Easy",
-    "skills": [
-      "Linked List"
-    ]
-  },
-  {
-    "id": 88,
-    "title": "Merge Sorted Array",
-    "title_slug": "merge-sorted-array",
-    "difficulty": "Easy",
-    "skills": [
-      "Array",
-      "Sorting",
-      "Two Pointers"
-    ]
-  },
-  {
-    "id": 121,
-    "title": "Best Time to Buy and Sell Stock",
-    "title_slug": "best-time-to-buy-and-sell-stock",
-    "difficulty": "Easy",
-    "skills": [
-      "Array",
-      "Dynamic Programming"
-    ]
-  },
-  {
-    "id": 125,
-    "title": "Valid Palindrome",
-    "title_slug": "valid-palindrome",
-    "difficulty": "Easy",
-    "skills": [
-      "String",
-      "Two Pointers"
-    ]
-  },
-  {
-    "id": 141,
-    "title": "Linked List Cycle",
-    "title_slug": "linked-list-cycle",
-    "difficulty": "Easy",
-    "skills": [
-      "Hash Table",
-      "Linked List",
-      "Two Pointers"
-    ]
-  },
-  {
-    "id": 160,
-    "title": "Intersection of Two Linked Lists",
-    "title_slug": "intersection-of-two-linked-lists",
-    "difficulty": "Easy",
-    "skills": [
-      "Hash Table",
-      "Linked List",
-      "Two Pointers"
-    ]
-  },
-  {
-    "id": 203,
-    "title": "Remove Linked List Elements",
-    "title_slug": "remove-linked-list-elements",
-    "difficulty": "Easy",
-    "skills": [
-      "Linked List",
-      "Recursion"
-    ]
-  },
-  {
-    "id": 206,
-    "title": "Reverse Linked List",
-    "title_slug": "reverse-linked-list",
-    "difficulty": "Easy",
-    "skills": [
-      "Linked List",
-      "Recursion"
-    ]
-  },
-  {
-    "id": 217,
-    "title": "Contains Duplicate",
-    "title_slug": "contains-duplicate",
-    "difficulty": "Easy",
-    "skills": [
-      "Array",
-      "Hash Table",
-      "Sorting"
-    ]
-  },
-  {
-    "id": 234,
-    "title": "Palindrome Linked List",
-    "title_slug": "palindrome-linked-list",
-    "difficulty": "Easy",
-    "skills": [
-      "Linked List",
-      "Recursion",
-      "Stack",
-      "Two Pointers"
-    ]
-  },
-  {
-    "id": 242,
-    "title": "Valid Anagram",
-    "title_slug": "valid-anagram",
-    "difficulty": "Easy",
-    "skills": [
-      "Hash Table",
-      "Sorting",
-      "String"
-    ]
-  },
-  {
-    "id": 283,
-    "title": "Move Zeroes",
-    "title_slug": "move-zeroes",
-    "difficulty": "Easy",
-    "skills": [
-      "Array",
-      "Two Pointers"
-    ]
-  },
-  {
-    "id": 344,
-    "title": "Reverse String",
-    "title_slug": "reverse-string",
-    "difficulty": "Easy",
-    "skills": [
-      "String",
-      "Two Pointers"
-    ]
-  },
-  {
-    "id": 349,
-    "title": "Intersection of Two Arrays",
-    "title_slug": "intersection-of-two-arrays",
-    "difficulty": "Easy",
-    "skills": [
-      "Array",
-      "Binary Search",
-      "Hash Table",
-      "Sorting",
-      "Two Pointers"
-    ]
-  },
-  {
-    "id": 350,
-    "title": "Intersection of Two Arrays II",
-    "title_slug": "intersection-of-two-arrays-ii",
-    "difficulty": "Easy",
-    "skills": [
-      "Array",
-      "Binary Search",
-      "Hash Table",
-      "Sorting",
-      "Two Pointers"
-    ]
-  },
-  {
-    "id": 387,
-    "title": "First Unique Character in a String",
-    "title_slug": "first-unique-character-in-a-string",
-    "difficulty": "Easy",
-    "skills": [
-      "Counting",
-      "Hash Table",
-      "Queue",
-      "String"
-    ]
-  },
-  {
-    "id": 560,
-    "title": "Subarray Sum Equals K",
-    "title_slug": "subarray-sum-equals-k",
-    "difficulty": "Medium",
-    "skills": [
-      "Array",
-      "Hash Table",
-      "Prefix Sum"
-    ]
-  },
-  {
-    "id": 643,
-    "title": "Maximum Average Subarray I",
-    "title_slug": "maximum-average-subarray-i",
-    "difficulty": "Easy",
-    "skills": [
-      "Array",
-      "Sliding Window"
-    ]
-  },
-  {
-    "id": 724,
-    "title": "Find Pivot Index",
-    "title_slug": "find-pivot-index",
-    "difficulty": "Easy",
-    "skills": [
-      "Array",
-      "Prefix Sum"
-    ]
-  },
-  {
-    "id": 876,
-    "title": "Middle of the Linked List",
-    "title_slug": "middle-of-the-linked-list",
-    "difficulty": "Easy",
-    "skills": [
-      "Linked List",
-      "Two Pointers"
-    ]
-  },
-  {
-    "id": 977,
-    "title": "Squares of a Sorted Array",
-    "title_slug": "squares-of-a-sorted-array",
-    "difficulty": "Easy",
-    "skills": [
-      "Array",
-      "Sorting",
-      "Two Pointers"
-    ]
-  },
-  {
-    "id": 1290,
-    "title": "Convert Binary Number in a Linked List to Integer",
-    "title_slug": "convert-binary-number-in-a-linked-list-to-integer",
-    "difficulty": "Easy",
-    "skills": [
-      "Linked List",
-      "Math"
-    ]
-  },
-  {
-    "id": 3507,
-    "title": "Minimum Pair Removal to Sort Array I",
-    "title_slug": "minimum-pair-removal-to-sort-array-i",
-    "difficulty": "Easy",
-    "skills": [
-      "Array",
-      "Doubly-Linked List",
-      "Hash Table",
-      "Heap (Priority Queue)",
-      "Linked List",
-      "Ordered Set",
-      "Simulation"
-    ]
-  }
-]
+{
+  "version": 1,
+  "submissions": [
+    {
+      "id": 1,
+      "title": "Two Sum",
+      "title_slug": "two-sum",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Hash Table"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Add Two Numbers",
+      "title_slug": "add-two-numbers",
+      "difficulty": "Medium",
+      "skills": [
+        "Linked List",
+        "Math",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Valid Parentheses",
+      "title_slug": "valid-parentheses",
+      "difficulty": "Easy",
+      "skills": [
+        "Stack",
+        "String"
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Merge Two Sorted Lists",
+      "title_slug": "merge-two-sorted-lists",
+      "difficulty": "Easy",
+      "skills": [
+        "Linked List",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 53,
+      "title": "Maximum Subarray",
+      "title_slug": "maximum-subarray",
+      "difficulty": "Medium",
+      "skills": [
+        "Array",
+        "Divide and Conquer",
+        "Dynamic Programming"
+      ]
+    },
+    {
+      "id": 83,
+      "title": "Remove Duplicates from Sorted List",
+      "title_slug": "remove-duplicates-from-sorted-list",
+      "difficulty": "Easy",
+      "skills": [
+        "Linked List"
+      ]
+    },
+    {
+      "id": 88,
+      "title": "Merge Sorted Array",
+      "title_slug": "merge-sorted-array",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Sorting",
+        "Two Pointers"
+      ]
+    },
+    {
+      "id": 121,
+      "title": "Best Time to Buy and Sell Stock",
+      "title_slug": "best-time-to-buy-and-sell-stock",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Dynamic Programming"
+      ]
+    },
+    {
+      "id": 125,
+      "title": "Valid Palindrome",
+      "title_slug": "valid-palindrome",
+      "difficulty": "Easy",
+      "skills": [
+        "String",
+        "Two Pointers"
+      ]
+    },
+    {
+      "id": 141,
+      "title": "Linked List Cycle",
+      "title_slug": "linked-list-cycle",
+      "difficulty": "Easy",
+      "skills": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers"
+      ]
+    },
+    {
+      "id": 160,
+      "title": "Intersection of Two Linked Lists",
+      "title_slug": "intersection-of-two-linked-lists",
+      "difficulty": "Easy",
+      "skills": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers"
+      ]
+    },
+    {
+      "id": 203,
+      "title": "Remove Linked List Elements",
+      "title_slug": "remove-linked-list-elements",
+      "difficulty": "Easy",
+      "skills": [
+        "Linked List",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 206,
+      "title": "Reverse Linked List",
+      "title_slug": "reverse-linked-list",
+      "difficulty": "Easy",
+      "skills": [
+        "Linked List",
+        "Recursion"
+      ]
+    },
+    {
+      "id": 217,
+      "title": "Contains Duplicate",
+      "title_slug": "contains-duplicate",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Hash Table",
+        "Sorting"
+      ]
+    },
+    {
+      "id": 234,
+      "title": "Palindrome Linked List",
+      "title_slug": "palindrome-linked-list",
+      "difficulty": "Easy",
+      "skills": [
+        "Linked List",
+        "Recursion",
+        "Stack",
+        "Two Pointers"
+      ]
+    },
+    {
+      "id": 242,
+      "title": "Valid Anagram",
+      "title_slug": "valid-anagram",
+      "difficulty": "Easy",
+      "skills": [
+        "Hash Table",
+        "Sorting",
+        "String"
+      ]
+    },
+    {
+      "id": 283,
+      "title": "Move Zeroes",
+      "title_slug": "move-zeroes",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Two Pointers"
+      ]
+    },
+    {
+      "id": 344,
+      "title": "Reverse String",
+      "title_slug": "reverse-string",
+      "difficulty": "Easy",
+      "skills": [
+        "String",
+        "Two Pointers"
+      ]
+    },
+    {
+      "id": 349,
+      "title": "Intersection of Two Arrays",
+      "title_slug": "intersection-of-two-arrays",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Binary Search",
+        "Hash Table",
+        "Sorting",
+        "Two Pointers"
+      ]
+    },
+    {
+      "id": 350,
+      "title": "Intersection of Two Arrays II",
+      "title_slug": "intersection-of-two-arrays-ii",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Binary Search",
+        "Hash Table",
+        "Sorting",
+        "Two Pointers"
+      ]
+    },
+    {
+      "id": 387,
+      "title": "First Unique Character in a String",
+      "title_slug": "first-unique-character-in-a-string",
+      "difficulty": "Easy",
+      "skills": [
+        "Counting",
+        "Hash Table",
+        "Queue",
+        "String"
+      ]
+    },
+    {
+      "id": 560,
+      "title": "Subarray Sum Equals K",
+      "title_slug": "subarray-sum-equals-k",
+      "difficulty": "Medium",
+      "skills": [
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
+      ]
+    },
+    {
+      "id": 643,
+      "title": "Maximum Average Subarray I",
+      "title_slug": "maximum-average-subarray-i",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Sliding Window"
+      ]
+    },
+    {
+      "id": 724,
+      "title": "Find Pivot Index",
+      "title_slug": "find-pivot-index",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Prefix Sum"
+      ]
+    },
+    {
+      "id": 876,
+      "title": "Middle of the Linked List",
+      "title_slug": "middle-of-the-linked-list",
+      "difficulty": "Easy",
+      "skills": [
+        "Linked List",
+        "Two Pointers"
+      ]
+    },
+    {
+      "id": 977,
+      "title": "Squares of a Sorted Array",
+      "title_slug": "squares-of-a-sorted-array",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Sorting",
+        "Two Pointers"
+      ]
+    },
+    {
+      "id": 1290,
+      "title": "Convert Binary Number in a Linked List to Integer",
+      "title_slug": "convert-binary-number-in-a-linked-list-to-integer",
+      "difficulty": "Easy",
+      "skills": [
+        "Linked List",
+        "Math"
+      ]
+    },
+    {
+      "id": 3507,
+      "title": "Minimum Pair Removal to Sort Array I",
+      "title_slug": "minimum-pair-removal-to-sort-array-i",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Doubly-Linked List",
+        "Hash Table",
+        "Heap (Priority Queue)",
+        "Linked List",
+        "Ordered Set",
+        "Simulation"
+      ]
+    },
+    {
+      "key": "1738349454-1755423671",
+      "submissionId": "1738349454",
+      "problemId": "1",
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "difficulty": "Easy",
+      "skills": [
+        "Array",
+        "Hash Table"
+      ],
+      "language": "javascript",
+      "timestamp": 1755423671,
+      "path": "problems/0001-two-sum/2025-08-17T09-41-11.000Z.js"
+    }
+  ]
+}
