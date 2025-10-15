@@ -1,5 +1,4 @@
 <h2>53. Maximum Subarray</h2>
-
 <p>Given an integer array <code>nums</code>, find the <span data-keyword="subarray-nonempty">subarray</span> with the largest sum, and return <em>its sum</em>.</p>
 
 <p>&nbsp;</p>
