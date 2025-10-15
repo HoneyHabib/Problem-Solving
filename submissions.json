@@ -20,6 +20,16 @@
     ]
   },
   {
+    "id": 283,
+    "title": "Move Zeroes",
+    "title_slug": "move-zeroes",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 350,
     "title": "Intersection of Two Arrays II",
     "title_slug": "intersection-of-two-arrays-ii",
