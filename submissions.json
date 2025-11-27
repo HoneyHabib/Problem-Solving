@@ -118,5 +118,16 @@
       "Hash Table",
       "Prefix Sum"
     ]
+  },
+  {
+    "id": 977,
+    "title": "Squares of a Sorted Array",
+    "title_slug": "squares-of-a-sorted-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Sorting",
+      "Two Pointers"
+    ]
   }
 ]
