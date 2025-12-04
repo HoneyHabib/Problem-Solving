@@ -120,6 +120,16 @@
     ]
   },
   {
+    "id": 724,
+    "title": "Find Pivot Index",
+    "title_slug": "find-pivot-index",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Prefix Sum"
+    ]
+  },
+  {
     "id": 977,
     "title": "Squares of a Sorted Array",
     "title_slug": "squares-of-a-sorted-array",
