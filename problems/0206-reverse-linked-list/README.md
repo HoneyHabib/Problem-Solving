@@ -1,5 +1,4 @@
 <h2>206. Reverse Linked List</h2>
-
 <p>Given the <code>head</code> of a singly linked list, reverse the list, and return <em>the reversed list</em>.</p>
 
 <p>&nbsp;</p>
