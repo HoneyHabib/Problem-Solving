@@ -1,5 +1,4 @@
 <h2>83. Remove Duplicates from Sorted List</h2>
-
 <p>Given the <code>head</code> of a sorted linked list, <em>delete all duplicates such that each element appears only once</em>. Return <em>the linked list <strong>sorted</strong> as well</em>.</p>
 
 <p>&nbsp;</p>
