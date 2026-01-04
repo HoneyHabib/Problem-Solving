@@ -1,5 +1,4 @@
 <h2>3507. Minimum Pair Removal to Sort Array I</h2>
-
 <p>Given an array <code>nums</code>, you can perform the following operation any number of times:</p>
 
 <ul>
