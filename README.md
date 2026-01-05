@@ -2,7 +2,7 @@
 # LeetCode Submissions
 
 ![Easy](https://img.shields.io/badge/Easy-54-green)
-![Medium](https://img.shields.io/badge/Medium-12-orange)
+![Medium](https://img.shields.io/badge/Medium-13-orange)
 ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 | # | Title | Difficulty | Skills |
@@ -73,3 +73,4 @@
 | 61 | [Rotate List](https://leetcode.com/problems/rotate-list/) | Medium | Linked List, Two Pointers |
 | 82 | [Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | Medium | Linked List, Two Pointers |
 | 86 | [Partition List](https://leetcode.com/problems/partition-list/) | Medium | Linked List, Two Pointers |
+| 92 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Medium | Linked List |
