@@ -1,7 +1,7 @@
 
 # LeetCode Submissions
 
-![Easy](https://img.shields.io/badge/Easy-63-green)
+![Easy](https://img.shields.io/badge/Easy-64-green)
 ![Medium](https://img.shields.io/badge/Medium-17-orange)
 ![Hard](https://img.shields.io/badge/Hard-0-red)
 
@@ -87,3 +87,4 @@
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hash Table, String |
 | 290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | Easy | Hash Table, String |
 | 299 | [Bulls and Cows](https://leetcode.com/problems/bulls-and-cows/) | Medium | Hash Table, String, Counting |
+| 599 | [Minimum Index Sum of Two Lists](https://leetcode.com/problems/minimum-index-sum-of-two-lists/) | Easy | Array, Hash Table, String |
