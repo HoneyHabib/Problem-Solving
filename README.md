@@ -2,7 +2,7 @@
 # LeetCode Submissions
 
 ![Easy](https://img.shields.io/badge/Easy-72-green)
-![Medium](https://img.shields.io/badge/Medium-21-orange)
+![Medium](https://img.shields.io/badge/Medium-22-orange)
 ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 | # | Title | Difficulty | Skills |
@@ -100,3 +100,4 @@
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hash Table, String |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array, Prefix Sum |
 | 1109 | [Corporate Flight Bookings](https://leetcode.com/problems/corporate-flight-bookings/) | Medium | Array, Prefix Sum |
+| 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | Medium | Array, Sorting, Heap (Priority Queue), Simulation, Prefix Sum |
