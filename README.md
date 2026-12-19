@@ -1,6 +1,6 @@
 # LeetCode Submissions
 
-> Auto-generated with [LeetCode Synchronizer](https://github.com/HoneyHabib/LeetCode-Synchronizer-Plus)
+> Auto-generated with [LeetCode-Synchronizer-Plus](https://github.com/HoneyHabib/LeetCode-Synchronizer-Plus)
 
 ## Contents
 
