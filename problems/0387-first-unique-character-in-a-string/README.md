@@ -1,4 +1,5 @@
 <h2>387. First Unique Character in a String</h2>
+
 <p>Given a string <code>s</code>, find the <strong>first</strong> non-repeating character in it and return its index. If it <strong>does not</strong> exist, return <code>-1</code>.</p>
 
 <p>&nbsp;</p>

@@ -1,1416 +1,305 @@
-{
-  "version": 1,
-  "submissions": [
-    {
-      "id": 1,
-      "title": "Two Sum",
-      "title_slug": "two-sum",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Hash Table"
-      ]
-    },
-    {
-      "id": 2,
-      "title": "Add Two Numbers",
-      "title_slug": "add-two-numbers",
-      "difficulty": "Medium",
-      "skills": [
-        "Linked List",
-        "Math",
-        "Recursion"
-      ]
-    },
-    {
-      "id": 20,
-      "title": "Valid Parentheses",
-      "title_slug": "valid-parentheses",
-      "difficulty": "Easy",
-      "skills": [
-        "Stack",
-        "String"
-      ]
-    },
-    {
-      "id": 21,
-      "title": "Merge Two Sorted Lists",
-      "title_slug": "merge-two-sorted-lists",
-      "difficulty": "Easy",
-      "skills": [
-        "Linked List",
-        "Recursion"
-      ]
-    },
-    {
-      "id": 53,
-      "title": "Maximum Subarray",
-      "title_slug": "maximum-subarray",
-      "difficulty": "Medium",
-      "skills": [
-        "Array",
-        "Divide and Conquer",
-        "Dynamic Programming"
-      ]
-    },
-    {
-      "id": 83,
-      "title": "Remove Duplicates from Sorted List",
-      "title_slug": "remove-duplicates-from-sorted-list",
-      "difficulty": "Easy",
-      "skills": [
-        "Linked List"
-      ]
-    },
-    {
-      "id": 88,
-      "title": "Merge Sorted Array",
-      "title_slug": "merge-sorted-array",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Sorting",
-        "Two Pointers"
-      ]
-    },
-    {
-      "id": 121,
-      "title": "Best Time to Buy and Sell Stock",
-      "title_slug": "best-time-to-buy-and-sell-stock",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Dynamic Programming"
-      ]
-    },
-    {
-      "id": 125,
-      "title": "Valid Palindrome",
-      "title_slug": "valid-palindrome",
-      "difficulty": "Easy",
-      "skills": [
-        "String",
-        "Two Pointers"
-      ]
-    },
-    {
-      "id": 141,
-      "title": "Linked List Cycle",
-      "title_slug": "linked-list-cycle",
-      "difficulty": "Easy",
-      "skills": [
-        "Hash Table",
-        "Linked List",
-        "Two Pointers"
-      ]
-    },
-    {
-      "id": 160,
-      "title": "Intersection of Two Linked Lists",
-      "title_slug": "intersection-of-two-linked-lists",
-      "difficulty": "Easy",
-      "skills": [
-        "Hash Table",
-        "Linked List",
-        "Two Pointers"
-      ]
-    },
-    {
-      "id": 203,
-      "title": "Remove Linked List Elements",
-      "title_slug": "remove-linked-list-elements",
-      "difficulty": "Easy",
-      "skills": [
-        "Linked List",
-        "Recursion"
-      ]
-    },
-    {
-      "id": 206,
-      "title": "Reverse Linked List",
-      "title_slug": "reverse-linked-list",
-      "difficulty": "Easy",
-      "skills": [
-        "Linked List",
-        "Recursion"
-      ]
-    },
-    {
-      "id": 217,
-      "title": "Contains Duplicate",
-      "title_slug": "contains-duplicate",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Hash Table",
-        "Sorting"
-      ]
-    },
-    {
-      "id": 234,
-      "title": "Palindrome Linked List",
-      "title_slug": "palindrome-linked-list",
-      "difficulty": "Easy",
-      "skills": [
-        "Linked List",
-        "Recursion",
-        "Stack",
-        "Two Pointers"
-      ]
-    },
-    {
-      "id": 242,
-      "title": "Valid Anagram",
-      "title_slug": "valid-anagram",
-      "difficulty": "Easy",
-      "skills": [
-        "Hash Table",
-        "Sorting",
-        "String"
-      ]
-    },
-    {
-      "id": 283,
-      "title": "Move Zeroes",
-      "title_slug": "move-zeroes",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Two Pointers"
-      ]
-    },
-    {
-      "id": 344,
-      "title": "Reverse String",
-      "title_slug": "reverse-string",
-      "difficulty": "Easy",
-      "skills": [
-        "String",
-        "Two Pointers"
-      ]
-    },
-    {
-      "id": 349,
-      "title": "Intersection of Two Arrays",
-      "title_slug": "intersection-of-two-arrays",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Binary Search",
-        "Hash Table",
-        "Sorting",
-        "Two Pointers"
-      ]
-    },
-    {
-      "id": 350,
-      "title": "Intersection of Two Arrays II",
-      "title_slug": "intersection-of-two-arrays-ii",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Binary Search",
-        "Hash Table",
-        "Sorting",
-        "Two Pointers"
-      ]
-    },
-    {
-      "id": 387,
-      "title": "First Unique Character in a String",
-      "title_slug": "first-unique-character-in-a-string",
-      "difficulty": "Easy",
-      "skills": [
-        "Counting",
-        "Hash Table",
-        "Queue",
-        "String"
-      ]
-    },
-    {
-      "id": 560,
-      "title": "Subarray Sum Equals K",
-      "title_slug": "subarray-sum-equals-k",
-      "difficulty": "Medium",
-      "skills": [
-        "Array",
-        "Hash Table",
-        "Prefix Sum"
-      ]
-    },
-    {
-      "id": 643,
-      "title": "Maximum Average Subarray I",
-      "title_slug": "maximum-average-subarray-i",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Sliding Window"
-      ]
-    },
-    {
-      "id": 724,
-      "title": "Find Pivot Index",
-      "title_slug": "find-pivot-index",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Prefix Sum"
-      ]
-    },
-    {
-      "id": 876,
-      "title": "Middle of the Linked List",
-      "title_slug": "middle-of-the-linked-list",
-      "difficulty": "Easy",
-      "skills": [
-        "Linked List",
-        "Two Pointers"
-      ]
-    },
-    {
-      "id": 977,
-      "title": "Squares of a Sorted Array",
-      "title_slug": "squares-of-a-sorted-array",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Sorting",
-        "Two Pointers"
-      ]
-    },
-    {
-      "id": 1290,
-      "title": "Convert Binary Number in a Linked List to Integer",
-      "title_slug": "convert-binary-number-in-a-linked-list-to-integer",
-      "difficulty": "Easy",
-      "skills": [
-        "Linked List",
-        "Math"
-      ]
-    },
-    {
-      "id": 3507,
-      "title": "Minimum Pair Removal to Sort Array I",
-      "title_slug": "minimum-pair-removal-to-sort-array-i",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Doubly-Linked List",
-        "Hash Table",
-        "Heap (Priority Queue)",
-        "Linked List",
-        "Ordered Set",
-        "Simulation"
-      ]
-    },
-    {
-      "key": "1738349454-1755423671",
-      "submissionId": "1738349454",
-      "problemId": "1",
-      "title": "Two Sum",
-      "slug": "two-sum",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Hash Table"
-      ],
-      "language": "javascript",
-      "timestamp": 1755423671,
-      "path": "problems/0001-two-sum/2025-08-17T09-41-11.000Z.js"
-    },
-    {
-      "key": "1738442164-1755429957",
-      "submissionId": "1738442164",
-      "problemId": "121",
-      "title": "Best Time to Buy and Sell Stock",
-      "slug": "best-time-to-buy-and-sell-stock",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Dynamic Programming"
-      ],
-      "language": "javascript",
-      "timestamp": 1755429957,
-      "path": "problems/0121-best-time-to-buy-and-sell-stock/2025-08-17T11-25-57.000Z.js"
-    },
-    {
-      "key": "1740534698-1755587591",
-      "submissionId": "1740534698",
-      "problemId": "217",
-      "title": "Contains Duplicate",
-      "slug": "contains-duplicate",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Hash Table",
-        "Sorting"
-      ],
-      "language": "javascript",
-      "timestamp": 1755587591,
-      "path": "problems/0217-contains-duplicate/2025-08-19T07-13-11.000Z.js"
-    },
-    {
-      "key": "1740789751-1755605099",
-      "submissionId": "1740789751",
-      "problemId": "242",
-      "title": "Valid Anagram",
-      "slug": "valid-anagram",
-      "difficulty": "Easy",
-      "skills": [
-        "Hash Table",
-        "String",
-        "Sorting"
-      ],
-      "language": "javascript",
-      "timestamp": 1755605099,
-      "path": "problems/0242-valid-anagram/2025-08-19T12-04-59.000Z.js"
-    },
-    {
-      "key": "1745114721-1755933757",
-      "submissionId": "1745114721",
-      "problemId": "350",
-      "title": "Intersection of Two Arrays II",
-      "slug": "intersection-of-two-arrays-ii",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Hash Table",
-        "Two Pointers",
-        "Binary Search",
-        "Sorting"
-      ],
-      "language": "javascript",
-      "timestamp": 1755933757,
-      "path": "problems/0350-intersection-of-two-arrays-ii/2025-08-23T07-22-37.000Z.js"
-    },
-    {
-      "key": "1802264694-1760520568",
-      "submissionId": "1802264694",
-      "problemId": "125",
-      "title": "Valid Palindrome",
-      "slug": "valid-palindrome",
-      "difficulty": "Easy",
-      "skills": [
-        "Two Pointers",
-        "String"
-      ],
-      "language": "javascript",
-      "timestamp": 1760520568,
-      "path": "problems/0125-valid-palindrome/2025-10-15T09-29-28.000Z.js"
-    },
-    {
-      "key": "1802301754-1760523800",
-      "submissionId": "1802301754",
-      "problemId": "283",
-      "title": "Move Zeroes",
-      "slug": "move-zeroes",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Two Pointers"
-      ],
-      "language": "javascript",
-      "timestamp": 1760523800,
-      "path": "problems/0283-move-zeroes/2025-10-15T10-23-20.000Z.js"
-    },
-    {
-      "key": "1802313117-1760524853",
-      "submissionId": "1802313117",
-      "problemId": "217",
-      "title": "Contains Duplicate",
-      "slug": "contains-duplicate",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Hash Table",
-        "Sorting"
-      ],
-      "language": "javascript",
-      "timestamp": 1760524853,
-      "path": "problems/0217-contains-duplicate/2025-10-15T10-40-53.000Z.js"
-    },
-    {
-      "key": "1802324905-1760525991",
-      "submissionId": "1802324905",
-      "problemId": "344",
-      "title": "Reverse String",
-      "slug": "reverse-string",
-      "difficulty": "Easy",
-      "skills": [
-        "Two Pointers",
-        "String"
-      ],
-      "language": "javascript",
-      "timestamp": 1760525991,
-      "path": "problems/0344-reverse-string/2025-10-15T10-59-51.000Z.js"
-    },
-    {
-      "key": "1802505720-1760540566",
-      "submissionId": "1802505720",
-      "problemId": "53",
-      "title": "Maximum Subarray",
-      "slug": "maximum-subarray",
-      "difficulty": "Medium",
-      "skills": [
-        "Array",
-        "Divide and Conquer",
-        "Dynamic Programming"
-      ],
-      "language": "javascript",
-      "timestamp": 1760540566,
-      "path": "problems/0053-maximum-subarray/2025-10-15T15-02-46.000Z.js"
-    },
-    {
-      "key": "1802560089-1760544037",
-      "submissionId": "1802560089",
-      "problemId": "349",
-      "title": "Intersection of Two Arrays",
-      "slug": "intersection-of-two-arrays",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Hash Table",
-        "Two Pointers",
-        "Binary Search",
-        "Sorting"
-      ],
-      "language": "javascript",
-      "timestamp": 1760544037,
-      "path": "problems/0349-intersection-of-two-arrays/2025-10-15T16-00-37.000Z.js"
-    },
-    {
-      "key": "1838513910-1763989283",
-      "submissionId": "1838513910",
-      "problemId": "125",
-      "title": "Valid Palindrome",
-      "slug": "valid-palindrome",
-      "difficulty": "Easy",
-      "skills": [
-        "Two Pointers",
-        "String"
-      ],
-      "language": "javascript",
-      "timestamp": 1763989283,
-      "path": "problems/0125-valid-palindrome/2025-11-24T13-01-23.000Z.js"
-    },
-    {
-      "key": "1840334137-1764170146",
-      "submissionId": "1840334137",
-      "problemId": "53",
-      "title": "Maximum Subarray",
-      "slug": "maximum-subarray",
-      "difficulty": "Medium",
-      "skills": [
-        "Array",
-        "Divide and Conquer",
-        "Dynamic Programming"
-      ],
-      "language": "javascript",
-      "timestamp": 1764170146,
-      "path": "problems/0053-maximum-subarray/2025-11-26T15-15-46.000Z.js"
-    },
-    {
-      "key": "1840844005-1764229176",
-      "submissionId": "1840844005",
-      "problemId": "560",
-      "title": "Subarray Sum Equals K",
-      "slug": "subarray-sum-equals-k",
-      "difficulty": "Medium",
-      "skills": [
-        "Array",
-        "Hash Table",
-        "Prefix Sum"
-      ],
-      "language": "javascript",
-      "timestamp": 1764229176,
-      "path": "problems/0560-subarray-sum-equals-k/2025-11-27T07-39-36.000Z.js"
-    },
-    {
-      "key": "1840954865-1764241268",
-      "submissionId": "1840954865",
-      "problemId": "242",
-      "title": "Valid Anagram",
-      "slug": "valid-anagram",
-      "difficulty": "Easy",
-      "skills": [
-        "Hash Table",
-        "String",
-        "Sorting"
-      ],
-      "language": "javascript",
-      "timestamp": 1764241268,
-      "path": "problems/0242-valid-anagram/2025-11-27T11-01-08.000Z.js"
-    },
-    {
-      "key": "1841047430-1764251227",
-      "submissionId": "1841047430",
-      "problemId": "977",
-      "title": "Squares of a Sorted Array",
-      "slug": "squares-of-a-sorted-array",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Two Pointers",
-        "Sorting"
-      ],
-      "language": "javascript",
-      "timestamp": 1764251227,
-      "path": "problems/0977-squares-of-a-sorted-array/2025-11-27T13-47-07.000Z.js"
-    },
-    {
-      "key": "1846683819-1764843578",
-      "submissionId": "1846683819",
-      "problemId": "724",
-      "title": "Find Pivot Index",
-      "slug": "find-pivot-index",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Prefix Sum"
-      ],
-      "language": "javascript",
-      "timestamp": 1764843578,
-      "path": "problems/0724-find-pivot-index/2025-12-04T10-19-38.000Z.js"
-    },
-    {
-      "key": "1846712190-1764846479",
-      "submissionId": "1846712190",
-      "problemId": "387",
-      "title": "First Unique Character in a String",
-      "slug": "first-unique-character-in-a-string",
-      "difficulty": "Easy",
-      "skills": [
-        "Hash Table",
-        "String",
-        "Queue",
-        "Counting"
-      ],
-      "language": "javascript",
-      "timestamp": 1764846479,
-      "path": "problems/0387-first-unique-character-in-a-string/2025-12-04T11-07-59.000Z.js"
-    },
-    {
-      "key": "1846842121-1764858989",
-      "submissionId": "1846842121",
-      "problemId": "88",
-      "title": "Merge Sorted Array",
-      "slug": "merge-sorted-array",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Two Pointers",
-        "Sorting"
-      ],
-      "language": "javascript",
-      "timestamp": 1764858989,
-      "path": "problems/0088-merge-sorted-array/2025-12-04T14-36-29.000Z.js"
-    },
-    {
-      "key": "1847013594-1764871202",
-      "submissionId": "1847013594",
-      "problemId": "643",
-      "title": "Maximum Average Subarray I",
-      "slug": "maximum-average-subarray-i",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Sliding Window"
-      ],
-      "language": "javascript",
-      "timestamp": 1764871202,
-      "path": "problems/0643-maximum-average-subarray-i/2025-12-04T18-00-02.000Z.js"
-    },
-    {
-      "key": "1847062136-1764875103",
-      "submissionId": "1847062136",
-      "problemId": "20",
-      "title": "Valid Parentheses",
-      "slug": "valid-parentheses",
-      "difficulty": "Easy",
-      "skills": [
-        "String",
-        "Stack",
-        "Bracket Sequences"
-      ],
-      "language": "javascript",
-      "timestamp": 1764875103,
-      "path": "problems/0020-valid-parentheses/2025-12-04T19-05-03.000Z.js"
-    },
-    {
-      "key": "1873470442-1767464396",
-      "submissionId": "1873470442",
-      "problemId": "21",
-      "title": "Merge Two Sorted Lists",
-      "slug": "merge-two-sorted-lists",
-      "difficulty": "Easy",
-      "skills": [
-        "Linked List",
-        "Recursion"
-      ],
-      "language": "javascript",
-      "timestamp": 1767464396,
-      "path": "problems/0021-merge-two-sorted-lists/2026-01-03T18-19-56.000Z.js"
-    },
-    {
-      "key": "1873481019-1767464999",
-      "submissionId": "1873481019",
-      "problemId": "83",
-      "title": "Remove Duplicates from Sorted List",
-      "slug": "remove-duplicates-from-sorted-list",
-      "difficulty": "Easy",
-      "skills": [
-        "Linked List"
-      ],
-      "language": "javascript",
-      "timestamp": 1767464999,
-      "path": "problems/0083-remove-duplicates-from-sorted-list/2026-01-03T18-29-59.000Z.js"
-    },
-    {
-      "key": "1873491469-1767465692",
-      "submissionId": "1873491469",
-      "problemId": "141",
-      "title": "Linked List Cycle",
-      "slug": "linked-list-cycle",
-      "difficulty": "Easy",
-      "skills": [
-        "Hash Table",
-        "Linked List",
-        "Two Pointers",
-        "Floyd's Cycle Finding Algorithm"
-      ],
-      "language": "javascript",
-      "timestamp": 1767465692,
-      "path": "problems/0141-linked-list-cycle/2026-01-03T18-41-32.000Z.js"
-    },
-    {
-      "key": "1873507972-1767466956",
-      "submissionId": "1873507972",
-      "problemId": "160",
-      "title": "Intersection of Two Linked Lists",
-      "slug": "intersection-of-two-linked-lists",
-      "difficulty": "Easy",
-      "skills": [
-        "Hash Table",
-        "Linked List",
-        "Two Pointers"
-      ],
-      "language": "javascript",
-      "timestamp": 1767466956,
-      "path": "problems/0160-intersection-of-two-linked-lists/2026-01-03T19-02-36.000Z.js"
-    },
-    {
-      "key": "1873523489-1767468242",
-      "submissionId": "1873523489",
-      "problemId": "203",
-      "title": "Remove Linked List Elements",
-      "slug": "remove-linked-list-elements",
-      "difficulty": "Easy",
-      "skills": [
-        "Linked List",
-        "Recursion"
-      ],
-      "language": "javascript",
-      "timestamp": 1767468242,
-      "path": "problems/0203-remove-linked-list-elements/2026-01-03T19-24-02.000Z.js"
-    },
-    {
-      "key": "1873534135-1767469215",
-      "submissionId": "1873534135",
-      "problemId": "206",
-      "title": "Reverse Linked List",
-      "slug": "reverse-linked-list",
-      "difficulty": "Easy",
-      "skills": [
-        "Linked List",
-        "Recursion"
-      ],
-      "language": "javascript",
-      "timestamp": 1767469215,
-      "path": "problems/0206-reverse-linked-list/2026-01-03T19-40-15.000Z.js"
-    },
-    {
-      "key": "1873553321-1767471119",
-      "submissionId": "1873553321",
-      "problemId": "234",
-      "title": "Palindrome Linked List",
-      "slug": "palindrome-linked-list",
-      "difficulty": "Easy",
-      "skills": [
-        "Linked List",
-        "Two Pointers",
-        "Stack",
-        "Recursion"
-      ],
-      "language": "javascript",
-      "timestamp": 1767471119,
-      "path": "problems/0234-palindrome-linked-list/2026-01-03T20-11-59.000Z.js"
-    },
-    {
-      "key": "1873556441-1767471451",
-      "submissionId": "1873556441",
-      "problemId": "234",
-      "title": "Palindrome Linked List",
-      "slug": "palindrome-linked-list",
-      "difficulty": "Easy",
-      "skills": [
-        "Linked List",
-        "Two Pointers",
-        "Stack",
-        "Recursion"
-      ],
-      "language": "javascript",
-      "timestamp": 1767471451,
-      "path": "problems/0234-palindrome-linked-list/2026-01-03T20-17-31.000Z.js"
-    },
-    {
-      "key": "1874078773-1767522123",
-      "submissionId": "1874078773",
-      "problemId": "876",
-      "title": "Middle of the Linked List",
-      "slug": "middle-of-the-linked-list",
-      "difficulty": "Easy",
-      "skills": [
-        "Linked List",
-        "Two Pointers"
-      ],
-      "language": "javascript",
-      "timestamp": 1767522123,
-      "path": "problems/0876-middle-of-the-linked-list/2026-01-04T10-22-03.000Z.js"
-    },
-    {
-      "key": "1874099951-1767523685",
-      "submissionId": "1874099951",
-      "problemId": "1290",
-      "title": "Convert Binary Number in a Linked List to Integer",
-      "slug": "convert-binary-number-in-a-linked-list-to-integer",
-      "difficulty": "Easy",
-      "skills": [
-        "Linked List",
-        "Math"
-      ],
-      "language": "javascript",
-      "timestamp": 1767523685,
-      "path": "problems/1290-convert-binary-number-in-a-linked-list-to-integer/2026-01-04T10-48-05.000Z.js"
-    },
-    {
-      "key": "1874173751-1767529094",
-      "submissionId": "1874173751",
-      "problemId": "3507",
-      "title": "Minimum Pair Removal to Sort Array I",
-      "slug": "minimum-pair-removal-to-sort-array-i",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Hash Table",
-        "Linked List",
-        "Heap (Priority Queue)",
-        "Simulation",
-        "Doubly-Linked List",
-        "Ordered Set"
-      ],
-      "language": "javascript",
-      "timestamp": 1767529094,
-      "path": "problems/3507-minimum-pair-removal-to-sort-array-i/2026-01-04T12-18-14.000Z.js"
-    },
-    {
-      "key": "1874346119-1767540173",
-      "submissionId": "1874346119",
-      "problemId": "2",
-      "title": "Add Two Numbers",
-      "slug": "add-two-numbers",
-      "difficulty": "Medium",
-      "skills": [
-        "Linked List",
-        "Math",
-        "Recursion"
-      ],
-      "language": "javascript",
-      "timestamp": 1767540173,
-      "path": "problems/0002-add-two-numbers/2026-01-04T15-22-53.000Z.js"
-    },
-    {
-      "key": "1874623497-1767557367",
-      "submissionId": "1874623497",
-      "problemId": "19",
-      "title": "Remove Nth Node From End of List",
-      "slug": "remove-nth-node-from-end-of-list",
-      "difficulty": "Medium",
-      "skills": [
-        "Linked List",
-        "Two Pointers"
-      ],
-      "language": "javascript",
-      "timestamp": 1767557367,
-      "path": "problems/0019-remove-nth-node-from-end-of-list/2026-01-04T20-09-27.000Z.js"
-    },
-    {
-      "key": "1875248242-1767615202",
-      "submissionId": "1875248242",
-      "problemId": "24",
-      "title": "Swap Nodes in Pairs",
-      "slug": "swap-nodes-in-pairs",
-      "difficulty": "Medium",
-      "skills": [
-        "Linked List",
-        "Recursion"
-      ],
-      "language": "javascript",
-      "timestamp": 1767615202,
-      "path": "problems/0024-swap-nodes-in-pairs/2026-01-05T12-13-22.000Z.js"
-    },
-    {
-      "key": "1875408703-1767625222",
-      "submissionId": "1875408703",
-      "problemId": "61",
-      "title": "Rotate List",
-      "slug": "rotate-list",
-      "difficulty": "Medium",
-      "skills": [
-        "Linked List",
-        "Two Pointers"
-      ],
-      "language": "javascript",
-      "timestamp": 1767625222,
-      "path": "problems/0061-rotate-list/2026-01-05T15-00-22.000Z.js"
-    },
-    {
-      "key": "1875538803-1767631885",
-      "submissionId": "1875538803",
-      "problemId": "82",
-      "title": "Remove Duplicates from Sorted List II",
-      "slug": "remove-duplicates-from-sorted-list-ii",
-      "difficulty": "Medium",
-      "skills": [
-        "Linked List",
-        "Two Pointers"
-      ],
-      "language": "javascript",
-      "timestamp": 1767631885,
-      "path": "problems/0082-remove-duplicates-from-sorted-list-ii/2026-01-05T16-51-25.000Z.js"
-    },
-    {
-      "key": "1875666720-1767638011",
-      "submissionId": "1875666720",
-      "problemId": "86",
-      "title": "Partition List",
-      "slug": "partition-list",
-      "difficulty": "Medium",
-      "skills": [
-        "Linked List",
-        "Two Pointers"
-      ],
-      "language": "javascript",
-      "timestamp": 1767638011,
-      "path": "problems/0086-partition-list/2026-01-05T18-33-31.000Z.js"
-    },
-    {
-      "key": "1875736543-1767643558",
-      "submissionId": "1875736543",
-      "problemId": "92",
-      "title": "Reverse Linked List II",
-      "slug": "reverse-linked-list-ii",
-      "difficulty": "Medium",
-      "skills": [
-        "Linked List"
-      ],
-      "language": "javascript",
-      "timestamp": 1767643558,
-      "path": "problems/0092-reverse-linked-list-ii/2026-01-05T20-05-58.000Z.js"
-    },
-    {
-      "key": "1882161981-1768161544",
-      "submissionId": "1882161981",
-      "problemId": "1",
-      "title": "Two Sum",
-      "slug": "two-sum",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Hash Table"
-      ],
-      "language": "javascript",
-      "timestamp": 1768161544,
-      "path": "problems/0001-two-sum/2026-01-11T19-59-04.000Z.js"
-    },
-    {
-      "key": "1882742633-1768220164",
-      "submissionId": "1882742633",
-      "problemId": "169",
-      "title": "Majority Element",
-      "slug": "majority-element",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Hash Table",
-        "Divide and Conquer",
-        "Sorting",
-        "Counting",
-        "Boyer–Moore Majority Vote Algorithm"
-      ],
-      "language": "javascript",
-      "timestamp": 1768220164,
-      "path": "problems/0169-majority-element/2026-01-12T12-16-04.000Z.js"
-    },
-    {
-      "key": "1884160637-1768329566",
-      "submissionId": "1884160637",
-      "problemId": "383",
-      "title": "Ransom Note",
-      "slug": "ransom-note",
-      "difficulty": "Easy",
-      "skills": [
-        "Hash Table",
-        "String",
-        "Counting"
-      ],
-      "language": "javascript",
-      "timestamp": 1768329566,
-      "path": "problems/0383-ransom-note/2026-01-13T18-39-26.000Z.js"
-    },
-    {
-      "key": "1888763870-1768731115",
-      "submissionId": "1888763870",
-      "problemId": "49",
-      "title": "Group Anagrams",
-      "slug": "group-anagrams",
-      "difficulty": "Medium",
-      "skills": [
-        "Array",
-        "Hash Table",
-        "String",
-        "Sorting"
-      ],
-      "language": "javascript",
-      "timestamp": 1768731115,
-      "path": "problems/0049-group-anagrams/2026-01-18T10-11-55.000Z.js"
-    },
-    {
-      "key": "1888810906-1768735094",
-      "submissionId": "1888810906",
-      "problemId": "347",
-      "title": "Top K Frequent Elements",
-      "slug": "top-k-frequent-elements",
-      "difficulty": "Medium",
-      "skills": [
-        "Array",
-        "Hash Table",
-        "Divide and Conquer",
-        "Sorting",
-        "Heap (Priority Queue)",
-        "Bucket Sort",
-        "Counting",
-        "Quickselect"
-      ],
-      "language": "javascript",
-      "timestamp": 1768735094,
-      "path": "problems/0347-top-k-frequent-elements/2026-01-18T11-18-14.000Z.js"
-    },
-    {
-      "key": "1888865133-1768739894",
-      "submissionId": "1888865133",
-      "problemId": "1502",
-      "title": "Can Make Arithmetic Progression From Sequence",
-      "slug": "can-make-arithmetic-progression-from-sequence",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Sorting"
-      ],
-      "language": "javascript",
-      "timestamp": 1768739894,
-      "path": "problems/1502-can-make-arithmetic-progression-from-sequence/2026-01-18T12-38-14.000Z.js"
-    },
-    {
-      "key": "1888876817-1768740895",
-      "submissionId": "1888876817",
-      "problemId": "2667",
-      "title": "Create Hello World Function",
-      "slug": "create-hello-world-function",
-      "difficulty": "Easy",
-      "skills": [],
-      "language": "javascript",
-      "timestamp": 1768740895,
-      "path": "problems/2667-create-hello-world-function/2026-01-18T12-54-55.000Z.js"
-    },
-    {
-      "key": "1888904120-1768743356",
-      "submissionId": "1888904120",
-      "problemId": "128",
-      "title": "Longest Consecutive Sequence",
-      "slug": "longest-consecutive-sequence",
-      "difficulty": "Medium",
-      "skills": [
-        "Array",
-        "Hash Table",
-        "Union-Find"
-      ],
-      "language": "javascript",
-      "timestamp": 1768743356,
-      "path": "problems/0128-longest-consecutive-sequence/2026-01-18T13-35-56.000Z.js"
-    },
-    {
-      "key": "1896313186-1769332805",
-      "submissionId": "1896313186",
-      "problemId": "205",
-      "title": "Isomorphic Strings",
-      "slug": "isomorphic-strings",
-      "difficulty": "Easy",
-      "skills": [
-        "Hash Table",
-        "String"
-      ],
-      "language": "javascript",
-      "timestamp": 1769332805,
-      "path": "problems/0205-isomorphic-strings/2026-01-25T09-20-05.000Z.js"
-    },
-    {
-      "key": "1896372265-1769337138",
-      "submissionId": "1896372265",
-      "problemId": "290",
-      "title": "Word Pattern",
-      "slug": "word-pattern",
-      "difficulty": "Easy",
-      "skills": [
-        "Hash Table",
-        "String"
-      ],
-      "language": "javascript",
-      "timestamp": 1769337138,
-      "path": "problems/0290-word-pattern/2026-01-25T10-32-18.000Z.js"
-    },
-    {
-      "key": "1896579854-1769351622",
-      "submissionId": "1896579854",
-      "problemId": "205",
-      "title": "Isomorphic Strings",
-      "slug": "isomorphic-strings",
-      "difficulty": "Easy",
-      "skills": [
-        "Hash Table",
-        "String"
-      ],
-      "language": "javascript",
-      "timestamp": 1769351622,
-      "path": "problems/0205-isomorphic-strings/2026-01-25T14-33-42.000Z.js"
-    },
-    {
-      "key": "1896592417-1769352471",
-      "submissionId": "1896592417",
-      "problemId": "290",
-      "title": "Word Pattern",
-      "slug": "word-pattern",
-      "difficulty": "Easy",
-      "skills": [
-        "Hash Table",
-        "String"
-      ],
-      "language": "javascript",
-      "timestamp": 1769352471,
-      "path": "problems/0290-word-pattern/2026-01-25T14-47-51.000Z.js"
-    },
-    {
-      "key": "1896650342-1769356466",
-      "submissionId": "1896650342",
-      "problemId": "299",
-      "title": "Bulls and Cows",
-      "slug": "bulls-and-cows",
-      "difficulty": "Medium",
-      "skills": [
-        "Hash Table",
-        "String",
-        "Counting"
-      ],
-      "language": "javascript",
-      "timestamp": 1769356466,
-      "path": "problems/0299-bulls-and-cows/2026-01-25T15-54-26.000Z.js"
-    },
-    {
-      "key": "1898644563-1769522369",
-      "submissionId": "1898644563",
-      "problemId": "599",
-      "title": "Minimum Index Sum of Two Lists",
-      "slug": "minimum-index-sum-of-two-lists",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Hash Table",
-        "String"
-      ],
-      "language": "javascript",
-      "timestamp": 1769522369,
-      "path": "problems/0599-minimum-index-sum-of-two-lists/2026-01-27T13-59-29.000Z.js"
-    },
-    {
-      "key": "1899714497-1769600893",
-      "submissionId": "1899714497",
-      "problemId": "2352",
-      "title": "Equal Row and Column Pairs",
-      "slug": "equal-row-and-column-pairs",
-      "difficulty": "Medium",
-      "skills": [
-        "Array",
-        "Hash Table",
-        "Matrix",
-        "Simulation"
-      ],
-      "language": "javascript",
-      "timestamp": 1769600893,
-      "path": "problems/2352-equal-row-and-column-pairs/2026-01-28T11-48-13.000Z.js"
-    },
-    {
-      "key": "1909007075-1770288355",
-      "submissionId": "1909007075",
-      "problemId": "1480",
-      "title": "Running Sum of 1d Array",
-      "slug": "running-sum-of-1d-array",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Prefix Sum"
-      ],
-      "language": "javascript",
-      "timestamp": 1770288355,
-      "path": "problems/1480-running-sum-of-1d-array/2026-02-05T10-45-55.000Z.js"
-    },
-    {
-      "key": "1909020522-1770289373",
-      "submissionId": "1909020522",
-      "problemId": "303",
-      "title": "Range Sum Query - Immutable",
-      "slug": "range-sum-query-immutable",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Design",
-        "Prefix Sum"
-      ],
-      "language": "javascript",
-      "timestamp": 1770289373,
-      "path": "problems/0303-range-sum-query-immutable/2026-02-05T11-02-53.000Z.js"
-    },
-    {
-      "key": "1910164450-1770375442",
-      "submissionId": "1910164450",
-      "problemId": "2574",
-      "title": "Left and Right Sum Differences",
-      "slug": "left-and-right-sum-differences",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Prefix Sum"
-      ],
-      "language": "javascript",
-      "timestamp": 1770375442,
-      "path": "problems/2574-left-and-right-sum-differences/2026-02-06T10-57-22.000Z.js"
-    },
-    {
-      "key": "1910174105-1770376197",
-      "submissionId": "1910174105",
-      "problemId": "2574",
-      "title": "Left and Right Sum Differences",
-      "slug": "left-and-right-sum-differences",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Prefix Sum"
-      ],
-      "language": "javascript",
-      "timestamp": 1770376197,
-      "path": "problems/2574-left-and-right-sum-differences/2026-02-06T11-09-57.000Z.js"
-    },
-    {
-      "key": "1910611056-1770403295",
-      "submissionId": "1910611056",
-      "problemId": "1588",
-      "title": "Sum of All Odd Length Subarrays",
-      "slug": "sum-of-all-odd-length-subarrays",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Math",
-        "Prefix Sum"
-      ],
-      "language": "javascript",
-      "timestamp": 1770403295,
-      "path": "problems/1588-sum-of-all-odd-length-subarrays/2026-02-06T18-41-35.000Z.js"
-    },
-    {
-      "key": "1910649476-1770406187",
-      "submissionId": "1910649476",
-      "problemId": "523",
-      "title": "Continuous Subarray Sum",
-      "slug": "continuous-subarray-sum",
-      "difficulty": "Medium",
-      "skills": [
-        "Array",
-        "Hash Table",
-        "Math",
-        "Prefix Sum",
-        "Pigeonhole Principle"
-      ],
-      "language": "javascript",
-      "timestamp": 1770406187,
-      "path": "problems/0523-continuous-subarray-sum/2026-02-06T19-29-47.000Z.js"
-    },
-    {
-      "key": "1910680322-1770409112",
-      "submissionId": "1910680322",
-      "problemId": "238",
-      "title": "Product of Array Except Self",
-      "slug": "product-of-array-except-self",
-      "difficulty": "Medium",
-      "skills": [
-        "Array",
-        "Prefix Sum"
-      ],
-      "language": "javascript",
-      "timestamp": 1770409112,
-      "path": "problems/0238-product-of-array-except-self/2026-02-06T20-18-32.000Z.js"
-    },
-    {
-      "key": "2061674335-1783597771",
-      "submissionId": "2061674335",
-      "problemId": "387",
-      "title": "First Unique Character in a String",
-      "slug": "first-unique-character-in-a-string",
-      "difficulty": "Easy",
-      "skills": [
-        "Hash Table",
-        "String",
-        "Queue",
-        "Counting"
-      ],
-      "language": "javascript",
-      "timestamp": 1783597771,
-      "path": "problems/0387-first-unique-character-in-a-string/2026-07-09T11-49-31.000Z.js"
-    },
-    {
-      "key": "2063689244-1783761094",
-      "submissionId": "2063689244",
-      "problemId": "205",
-      "title": "Isomorphic Strings",
-      "slug": "isomorphic-strings",
-      "difficulty": "Easy",
-      "skills": [
-        "Hash Table",
-        "String"
-      ],
-      "language": "javascript",
-      "timestamp": 1783761094,
-      "path": "problems/0205-isomorphic-strings/2026-07-11T09-11-34.000Z.js"
-    },
-    {
-      "key": "2063930574-1783778295",
-      "submissionId": "2063930574",
-      "problemId": "724",
-      "title": "Find Pivot Index",
-      "slug": "find-pivot-index",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Prefix Sum"
-      ],
-      "language": "javascript",
-      "timestamp": 1783778295,
-      "path": "problems/0724-find-pivot-index/2026-07-11T13-58-15.000Z.js"
-    },
-    {
-      "key": "2099264471-1786202756",
-      "submissionId": "2099264471",
-      "problemId": "1109",
-      "title": "Corporate Flight Bookings",
-      "slug": "corporate-flight-bookings",
-      "difficulty": "Medium",
-      "skills": [
-        "Array",
-        "Prefix Sum"
-      ],
-      "language": "javascript",
-      "timestamp": 1786202756,
-      "path": "problems/1109-corporate-flight-bookings/2026-08-08T15-25-56.000Z.js"
-    },
-    {
-      "key": "2099386927-1786208948",
-      "submissionId": "2099386927",
-      "problemId": "1094",
-      "title": "Car Pooling",
-      "slug": "car-pooling",
-      "difficulty": "Medium",
-      "skills": [
-        "Array",
-        "Sorting",
-        "Heap (Priority Queue)",
-        "Simulation",
-        "Prefix Sum"
-      ],
-      "language": "javascript",
-      "timestamp": 1786208948,
-      "path": "problems/1094-car-pooling/2026-08-08T17-09-08.000Z.js"
-    },
-    {
-      "key": "2100312863-1786277391",
-      "submissionId": "2100312863",
-      "problemId": "1590",
-      "title": "Make Sum Divisible by P",
-      "slug": "make-sum-divisible-by-p",
-      "difficulty": "Medium",
-      "skills": [
-        "Array",
-        "Hash Table",
-        "Prefix Sum"
-      ],
-      "language": "javascript",
-      "timestamp": 1786277391,
-      "path": "problems/1590-make-sum-divisible-by-p/2026-08-09T12-09-51.000Z.js"
-    },
-    {
-      "key": "2101655220-1786372071",
-      "submissionId": "2101655220",
-      "problemId": "930",
-      "title": "Binary Subarrays With Sum",
-      "slug": "binary-subarrays-with-sum",
-      "difficulty": "Medium",
-      "skills": [
-        "Array",
-        "Hash Table",
-        "Sliding Window",
-        "Prefix Sum"
-      ],
-      "language": "javascript",
-      "timestamp": 1786372071,
-      "path": "problems/0930-binary-subarrays-with-sum/2026-08-10T14-27-51.000Z.js"
-    },
-    {
-      "key": "2220595530-1797693507",
-      "submissionId": "2220595530",
-      "problemId": "1929",
-      "title": "Concatenation of Array",
-      "slug": "concatenation-of-array",
-      "difficulty": "Easy",
-      "skills": [
-        "Array",
-        "Simulation"
-      ],
-      "language": "javascript",
-      "timestamp": 1797693507,
-      "path": "problems/1929-concatenation-of-array/2026-12-19T15-18-27.000Z.js"
-    },
-    {
-      "key": "2220661512-1797697915",
-      "submissionId": "2220661512",
-      "problemId": "412",
-      "title": "Fizz Buzz",
-      "slug": "fizz-buzz",
-      "difficulty": "Easy",
-      "skills": [
-        "Math",
-        "String",
-        "Simulation"
-      ],
-      "language": "javascript",
-      "timestamp": 1797697915,
-      "path": "problems/0412-fizz-buzz/2026-12-19T16-31-55.000Z.js"
-    }
-  ]
-}
+[
+  {
+    "id": 1,
+    "title": "Two Sum",
+    "title_slug": "two-sum",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Add Two Numbers",
+    "title_slug": "add-two-numbers",
+    "difficulty": "Medium",
+    "skills": [
+      "Linked List",
+      "Math",
+      "Recursion"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Valid Parentheses",
+    "title_slug": "valid-parentheses",
+    "difficulty": "Easy",
+    "skills": [
+      "Stack",
+      "String"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Merge Two Sorted Lists",
+    "title_slug": "merge-two-sorted-lists",
+    "difficulty": "Easy",
+    "skills": [
+      "Linked List",
+      "Recursion"
+    ]
+  },
+  {
+    "id": 53,
+    "title": "Maximum Subarray",
+    "title_slug": "maximum-subarray",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Divide and Conquer",
+      "Dynamic Programming"
+    ]
+  },
+  {
+    "id": 83,
+    "title": "Remove Duplicates from Sorted List",
+    "title_slug": "remove-duplicates-from-sorted-list",
+    "difficulty": "Easy",
+    "skills": [
+      "Linked List"
+    ]
+  },
+  {
+    "id": 88,
+    "title": "Merge Sorted Array",
+    "title_slug": "merge-sorted-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Sorting",
+      "Two Pointers"
+    ]
+  },
+  {
+    "id": 121,
+    "title": "Best Time to Buy and Sell Stock",
+    "title_slug": "best-time-to-buy-and-sell-stock",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Dynamic Programming"
+    ]
+  },
+  {
+    "id": 125,
+    "title": "Valid Palindrome",
+    "title_slug": "valid-palindrome",
+    "difficulty": "Easy",
+    "skills": [
+      "String",
+      "Two Pointers"
+    ]
+  },
+  {
+    "id": 141,
+    "title": "Linked List Cycle",
+    "title_slug": "linked-list-cycle",
+    "difficulty": "Easy",
+    "skills": [
+      "Hash Table",
+      "Linked List",
+      "Two Pointers"
+    ]
+  },
+  {
+    "id": 160,
+    "title": "Intersection of Two Linked Lists",
+    "title_slug": "intersection-of-two-linked-lists",
+    "difficulty": "Easy",
+    "skills": [
+      "Hash Table",
+      "Linked List",
+      "Two Pointers"
+    ]
+  },
+  {
+    "id": 203,
+    "title": "Remove Linked List Elements",
+    "title_slug": "remove-linked-list-elements",
+    "difficulty": "Easy",
+    "skills": [
+      "Linked List",
+      "Recursion"
+    ]
+  },
+  {
+    "id": 206,
+    "title": "Reverse Linked List",
+    "title_slug": "reverse-linked-list",
+    "difficulty": "Easy",
+    "skills": [
+      "Linked List",
+      "Recursion"
+    ]
+  },
+  {
+    "id": 217,
+    "title": "Contains Duplicate",
+    "title_slug": "contains-duplicate",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Sorting"
+    ]
+  },
+  {
+    "id": 234,
+    "title": "Palindrome Linked List",
+    "title_slug": "palindrome-linked-list",
+    "difficulty": "Easy",
+    "skills": [
+      "Linked List",
+      "Recursion",
+      "Stack",
+      "Two Pointers"
+    ]
+  },
+  {
+    "id": 242,
+    "title": "Valid Anagram",
+    "title_slug": "valid-anagram",
+    "difficulty": "Easy",
+    "skills": [
+      "Hash Table",
+      "Sorting",
+      "String"
+    ]
+  },
+  {
+    "id": 283,
+    "title": "Move Zeroes",
+    "title_slug": "move-zeroes",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Two Pointers"
+    ]
+  },
+  {
+    "id": 344,
+    "title": "Reverse String",
+    "title_slug": "reverse-string",
+    "difficulty": "Easy",
+    "skills": [
+      "String",
+      "Two Pointers"
+    ]
+  },
+  {
+    "id": 349,
+    "title": "Intersection of Two Arrays",
+    "title_slug": "intersection-of-two-arrays",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Binary Search",
+      "Hash Table",
+      "Sorting",
+      "Two Pointers"
+    ]
+  },
+  {
+    "id": 350,
+    "title": "Intersection of Two Arrays II",
+    "title_slug": "intersection-of-two-arrays-ii",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Binary Search",
+      "Hash Table",
+      "Sorting",
+      "Two Pointers"
+    ]
+  },
+  {
+    "id": 387,
+    "title": "First Unique Character in a String",
+    "title_slug": "first-unique-character-in-a-string",
+    "difficulty": "Easy",
+    "skills": [
+      "Counting",
+      "Hash Table",
+      "Queue",
+      "String"
+    ]
+  },
+  {
+    "id": 560,
+    "title": "Subarray Sum Equals K",
+    "title_slug": "subarray-sum-equals-k",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Prefix Sum"
+    ]
+  },
+  {
+    "id": 643,
+    "title": "Maximum Average Subarray I",
+    "title_slug": "maximum-average-subarray-i",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Sliding Window"
+    ]
+  },
+  {
+    "id": 724,
+    "title": "Find Pivot Index",
+    "title_slug": "find-pivot-index",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Prefix Sum"
+    ]
+  },
+  {
+    "id": 876,
+    "title": "Middle of the Linked List",
+    "title_slug": "middle-of-the-linked-list",
+    "difficulty": "Easy",
+    "skills": [
+      "Linked List",
+      "Two Pointers"
+    ]
+  },
+  {
+    "id": 977,
+    "title": "Squares of a Sorted Array",
+    "title_slug": "squares-of-a-sorted-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Sorting",
+      "Two Pointers"
+    ]
+  },
+  {
+    "id": 1290,
+    "title": "Convert Binary Number in a Linked List to Integer",
+    "title_slug": "convert-binary-number-in-a-linked-list-to-integer",
+    "difficulty": "Easy",
+    "skills": [
+      "Linked List",
+      "Math"
+    ]
+  },
+  {
+    "id": 3507,
+    "title": "Minimum Pair Removal to Sort Array I",
+    "title_slug": "minimum-pair-removal-to-sort-array-i",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Doubly-Linked List",
+      "Hash Table",
+      "Heap (Priority Queue)",
+      "Linked List",
+      "Ordered Set",
+      "Simulation"
+    ]
+  }
+]
